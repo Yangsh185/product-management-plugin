@@ -4,20 +4,56 @@ This repository contains the local Codex plugin named `product-management`.
 
 ## Install On Another Computer
 
-Clone this repository directly into the Codex personal plugin cache path:
+Clone this repository into the personal marketplace plugin source path:
 
 ```bash
-mkdir -p ~/.codex/plugins/cache/personal/product-management
-git clone <REPO_URL> ~/.codex/plugins/cache/personal/product-management/0.1.0
+mkdir -p ~/plugins
+git clone <REPO_URL> ~/plugins/product-management
 ```
 
-Restart the Codex desktop app after cloning. The plugin should appear as `产品管理`.
+Create or update the personal marketplace file:
+
+```bash
+mkdir -p ~/.agents/plugins
+
+cat > ~/.agents/plugins/marketplace.json <<'JSON'
+{
+  "name": "personal",
+  "interface": {
+    "displayName": "Personal"
+  },
+  "plugins": [
+    {
+      "name": "product-management",
+      "source": {
+        "source": "local",
+        "path": "./plugins/product-management"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
+JSON
+```
+
+Install the plugin:
+
+```bash
+/Applications/Codex.app/Contents/Resources/codex plugin add product-management@personal
+```
+
+Restart the Codex desktop app after installing. The plugin should appear as `产品管理`.
 
 ## Update
 
 ```bash
-cd ~/.codex/plugins/cache/personal/product-management/0.1.0
+cd ~/plugins/product-management
 git pull
+/Applications/Codex.app/Contents/Resources/codex plugin add product-management@personal
 ```
 
 Restart Codex after updating.

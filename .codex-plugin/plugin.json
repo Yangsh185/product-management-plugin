@@ -1,0 +1,33 @@
+{
+  "name": "product-management",
+  "version": "0.1.0",
+  "description": "Senior product management expert suite for strategy, research, specs, design collaboration, validation, and risk review.",
+  "author": {
+    "name": "Local developer"
+  },
+  "keywords": [
+    "product-management",
+    "product-strategy",
+    "prd",
+    "figma",
+    "research",
+    "roadmap"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "产品管理",
+    "shortDescription": "资深产品管理专家组，覆盖策略、研究、PRD、设计、验证和风险评审。",
+    "longDescription": "产品管理插件提供一个面向资深 PM 工作流的专家套件，用于产品策略、用户研究、PRD/spec、路线图、Figma 协作、AI 产品规划、实现验证和风险评审。",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [
+      "Skills"
+    ],
+    "defaultPrompt": [
+      "用产品管理专家组帮我梳理这个产品方案",
+      "用产品管理专家组写一份 PRD",
+      "用产品管理专家组评审 roadmap 和风险"
+    ],
+    "brandColor": "#2563EB"
+  }
+}

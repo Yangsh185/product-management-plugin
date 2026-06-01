@@ -2,6 +2,14 @@
 
 This repository contains the local Codex plugin named `product-management`.
 
+It also bundles the supporting skills used by the product-management router, including Figma,
+Notion, Linear, OpenAI docs, ChatGPT apps, PDF, transcription, notebooks, Playwright, and security
+threat-model workflows.
+
+Some workflows still require the corresponding external service connection or local runtime. For
+example, Figma work still needs Figma access, Linear work still needs Linear access, and browser
+validation still needs a working browser/runtime on that computer.
+
 ## Install On Another Computer
 
 Clone this repository into the personal marketplace plugin source path:
@@ -48,6 +56,8 @@ Install the plugin:
 
 Restart the Codex desktop app after installing. The plugin should appear as `产品管理`.
 
+Start a new Codex thread before testing newly installed skills.
+
 ## Update
 
 ```bash
@@ -62,7 +72,7 @@ Restart Codex after updating.
 
 ```text
 .codex-plugin/plugin.json
-skills/product-management/SKILL.md
+skills/*/SKILL.md
 ```
 
 The repository root is the plugin root.
